@@ -1,5 +1,6 @@
 ### Azure Function - Registration (**register-user-func**)
-The register-user-func is a Http triggered Azure function.  
+
+The register-user-func is a http triggered Azure function.  
 
 The function allows a user to register on to the system.
 
