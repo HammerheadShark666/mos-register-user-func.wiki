@@ -10,3 +10,7 @@ The function saves the users details to the user db/table and places the users d
 &nbsp;  
  
 ![Register 2](https://github.com/user-attachments/assets/ef293340-43d0-46a4-8570-e640b4425823)
+
+### Code
+
+The code for **register-user-func** can be found at [code](https://github.com/HammerheadShark666/mos-register-az-function)
