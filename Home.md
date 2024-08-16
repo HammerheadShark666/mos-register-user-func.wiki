@@ -15,7 +15,7 @@ The Registration function is based on .NET 8 and uses the MediatR design pattern
 
 The Github repository is integrated with Azure to provide continuous integration and continuous deployment (CI/CD) to an Azure Function.
 
-The workflow that carries out the CI/CD also executes a Postman collection of tests on the deployed function.
+The workflow that carries out the CI/CD also executes unit tests and a Postman collection of tests on the deployed function.
 
 ### Code
 
