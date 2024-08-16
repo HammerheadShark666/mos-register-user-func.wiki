@@ -1,6 +1,6 @@
-### Azure Function - Registration (**register-user-func**)
+### Azure Function - Registration (**mos-register-user-func**)
 
-The register-user-func is a http triggered Azure function.  
+The mos-register-user-func is a http triggered Azure function.  
 
 The function allows a user to register on to the system.
 
@@ -19,4 +19,4 @@ The workflow that carries out the CI/CD also executes a Postman collection of te
 
 ### Code
 
-The code for **register-user-func** can be found at [code](https://github.com/HammerheadShark666/mos-register-az-function)
+The code for **mos-register-user-func** can be found at [code](https://github.com/HammerheadShark666/mos-register-user-func)
