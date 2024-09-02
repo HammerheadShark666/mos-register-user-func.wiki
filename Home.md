@@ -1,11 +1,10 @@
 ### Azure Function - Registration (**mos-register-user-func**)
 
-The mos-register-user-func is a http triggered Azure function.  
+The **mos-register-user-func** is a http triggered Azure function.  
 
 The function allows a user to register on to the system.
 
-The function saves the users details to the user db/table and places the users details onto the Service Bus (**sbns-microservices-order-system**) queues
-**sbq-registered-user-customer** and **sbq-registered-user-customer-address**.  
+The function saves the users details to the user database/table and places the users details onto the Service Bus (**sbns-microservices-order-system**) queues (**sbq-registered-user-customer**) and (**sbq-registered-user-customer-address**).  
 
 &nbsp;  
  
