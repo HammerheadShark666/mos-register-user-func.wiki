@@ -16,6 +16,12 @@ The Github repository is integrated with Azure to provide continuous integration
 
 The workflow that carries out the CI/CD also executes unit tests and a Postman collection of tests on the deployed function.
 
+### User Microservice Database Design
+
+<img src="https://github.com/user-attachments/assets/0d5bb5c0-2e8f-4a68-8b4e-132208e24429" width="20%"/> 
+
+
+
 ### Code
 
 The code for **mos-register-user-func** can be found at [code](https://github.com/HammerheadShark666/mos-register-user-func)
